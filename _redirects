@@ -3,9 +3,9 @@ https://pidepizzi.com/* https://pidepizzi.es/:splat 301
 https://www.pidepizzi.com/* https://pidepizzi.es/:splat 301
 https://pizzipizzi.com/* https://pidepizzi.es/:splat 301
 https://www.pizzipizzi.com/* https://pidepizzi.es/:splat 301
-/aviso-legal /index.html 200
-/privacidad /index.html 200
-/cookies /index.html 200
-/condiciones /index.html 200
-/alergenos /index.html 200
-/accesibilidad /index.html 200
+/aviso-legal / 200
+/privacidad / 200
+/cookies / 200
+/condiciones / 200
+/alergenos / 200
+/accesibilidad / 200
