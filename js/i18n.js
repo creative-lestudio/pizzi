@@ -1,7 +1,7 @@
 /* PIZZI · Textos de la interfaz en 5 idiomas: [es, en, it, fr, de].
    I = textos de la app · DIAS_L = días de la semana · DESC = descripción de cada producto · NOM = nombre traducido · ALG = alérgenos */
 const LANGS=["es","en","it","fr","de"],LNAME={es:"Español",en:"English",it:"Italiano",fr:"Français",de:"Deutsch"};
-const I={"title":["PIZZI · Pide para recoger","PIZZI · Order for pickup","PIZZI · Ordina per il ritiro","PIZZI · Commandez à emporter","PIZZI · Bestellen zum Abholen"],
+const I={"title":["PIZZI · Pizza napoletana para llevar en València","PIZZI · Neapolitan pizza to take away in Valencia","PIZZI · Pizza napoletana da asporto a Valencia","PIZZI · Pizza napolitaine à emporter à Valence","PIZZI · Neapolitanische Pizza zum Mitnehmen in Valencia"],
 "home":["Pizzi, inicio","Pizzi, home","Pizzi, home","Pizzi, accueil","Pizzi, Startseite"],
 "back":["Volver","Back","Indietro","Retour","Zurück"],
 "lang_label":["Idioma","Language","Lingua","Langue","Sprache"],
