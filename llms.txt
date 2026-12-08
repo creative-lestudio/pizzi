@@ -1,0 +1,19 @@
+# PIZZI
+
+> Pizzi es una pizzería de pizza napoletana para llevar en València. Cinco locales; el pedido se hace por teléfono con el local elegido y se recoge recién salido del horno.
+
+Titular de la web: PIZZILA SL (CIF B23966229), C/ de les Carabasses, 3, 46001 València. Web: https://pidepizzi.es
+
+## Locales
+- Pizzi Mercado Central: C/ de les Carabasses, 3, 46001 València · +34 744 78 47 37
+- Pizzi Abastos: C/ de Sant Francesc de Borja, 20, 46007 València · +34 673 16 14 66
+- Pizzi Ruzafa: C. de Ruzafa, 58, 46004 València · +34 744 78 47 37
+- Pizzi Cánovas: C. de Joaquín Costa, 12, 46005 València · +34 604 81 24 26
+- Pizzi Peris y Valero: Av. de Peris i Valero, 189, 46005 València · +34 744 78 47 37
+
+## Información
+- [Carta y alérgenos](https://pidepizzi.es/#lacarta)
+- [Condiciones de venta](https://pidepizzi.es/condiciones)
+- [Política de privacidad](https://pidepizzi.es/privacidad)
+- [Aviso legal](https://pidepizzi.es/aviso-legal)
+- [Accesibilidad](https://pidepizzi.es/accesibilidad)
